@@ -1,0 +1,4 @@
+Codigo: 002, Nombre: tania, Nota: 4.0, Estado: Aprobada
+Codigo: 009, Nombre: teo, Nota: 3.0, Estado: Aprobada
+Codigo: 012, Nombre: veo, Nota: 5.0, Estado: Aprobada
+Codigo: 011}, Nombre: jesus, Nota: 4.0, Estado: Aprobada
